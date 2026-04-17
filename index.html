@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jaili Martins — Fullstack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner container">
+      <a href="#hero" class="logo">&lt;JM /&gt;</a>
+      <nav class="nav-links">
+        <a href="#about">Sobre</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projetos</a>
+        <a href="#contact">Contato</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="grid-overlay"></div>
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+    </div>
+    <div class="container hero-content">
+      <p class="hero-greeting">Olá, eu sou</p>
+      <h1 class="hero-name">Jaili Martins</h1>
+      <p class="hero-role">
+        <span class="typed" id="typedText"></span><span class="cursor">|</span>
+      </p>
+      <p class="hero-desc">
+        Desenvolvedor Fullstack apaixonado por criar experiências digitais elegantes e funcionais,
+        do front ao back-end.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">Ver Projetos</a>
+        <a href="https://github.com/jailimartins96" target="_blank" rel="noopener" class="btn btn-outline">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          GitHub
+        </a>
+      </div>
+      <div class="scroll-indicator">
+        <div class="scroll-dot"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// sobre mim</span>
+        <h2>Quem sou eu</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-avatar">
+          <div class="avatar-wrapper">
+            <img id="avatarImg" src="https://avatars.githubusercontent.com/jailimartins96" alt="Jaili Martins" onerror="this.src='https://ui-avatars.com/api/?name=Jaili+Martins&size=300&background=6366f1&color=fff&bold=true'" />
+            <div class="avatar-ring"></div>
+          </div>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num" id="statRepos">—</span>
+              <span class="stat-label">Repositórios</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" id="statFollowers">—</span>
+              <span class="stat-label">Seguidores</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" id="statFollowing">—</span>
+              <span class="stat-label">Seguindo</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-text">
+          <p>
+            Sou um desenvolvedor <strong>Fullstack</strong> com experiência em construir aplicações web
+            completas — desde interfaces modernas e responsivas até APIs robustas e escaláveis.
+          </p>
+          <p>
+            Trabalho com tecnologias como <strong>HTML, CSS, JavaScript</strong> no front-end e
+            <strong>PHP / Laravel</strong> no back-end, sempre focado em código limpo,
+            boas práticas e entrega de valor real.
+          </p>
+          <p>
+            Acredito que a melhor tecnologia é aquela que resolve o problema certo da maneira mais simples.
+            Estou sempre aprendendo e buscando novos desafios.
+          </p>
+          <a href="#contact" class="btn btn-primary" style="margin-top:1.5rem">Vamos conversar</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// tecnologias</span>
+        <h2>Skills &amp; Ferramentas</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon" style="background:#e34f26">
+            <svg viewBox="0 0 24 24" fill="white"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.239.003.23-2.622L5.003 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/></svg>
+          </div>
+          <span>HTML5</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon" style="background:#264de4">
+            <svg viewBox="0 0 24 24" fill="white"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.29 3.855L12 19.288l5.373-1.53L18.59 4.414z"/></svg>
+          </div>
+          <span>CSS3</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon" style="background:#f7df1e">
+            <svg viewBox="0 0 24 24" fill="#000"><path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/></svg>
+          </div>
+          <span>JavaScript</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon" style="background:#777bb3">
+            <svg viewBox="0 0 24 24" fill="white"><path d="M7.01 10.207h-.944l-.515 2.648h.838c.556 0 .97-.105 1.242-.314.272-.21.455-.559.55-1.049.092-.47.05-.802-.124-.995-.172-.193-.463-.29-.876-.29zM12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm-1.19 13.28H9.027l-.522 2.687H6.872l1.424-7.315h2.858c.84 0 1.464.206 1.872.617.41.41.546 1.004.41 1.785-.206 1.065-.683 1.802-1.426 2.226zm5.925 2.687h-1.57l.024-.133-.636-4.826-1.977 4.958h-1.453l-.498-7.315h1.57l.265 4.958 1.93-4.958h1.524l.586 4.958 1.93-4.958h1.59l-2.285 7.316z"/></svg>
+          </div>
+          <span>PHP</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon" style="background:#ff2d20">
+            <svg viewBox="0 0 24 24" fill="white"><path d="M23.642 5.43a.364.364 0 0 1 .014.1v5.149c0 .135-.073.26-.189.326l-4.323 2.49v4.934a.378.378 0 0 1-.188.326L9.93 23.949a.316.316 0 0 1-.066.027c-.008.004-.016.008-.024.01a.348.348 0 0 1-.192 0l-.024-.01a.29.29 0 0 1-.066-.027L.533 18.755a.376.376 0 0 1-.189-.326V2.974c0-.038.005-.073.014-.108a.3.3 0 0 1 .028-.068l.007-.015a.366.366 0 0 1 .071-.082.293.293 0 0 1 .022-.018L4.81.05a.378.378 0 0 1 .378 0l4.325 2.498L13.837.05a.378.378 0 0 1 .378 0l4.849 2.798.022.018c.029.022.054.048.071.082l.007.015a.29.29 0 0 1 .028.068zm-.756 5.353V6.41l-1.811 1.044-2.513 1.449v4.373zm-4.701 8.08V14.49l-2.476 1.404-7.059 4.01zm-11.26-2.474l4.713 2.72 4.684-2.657-4.684-2.704-4.713 2.641zm-4.701-9.795v9.615l4.701 2.71V8.596l-2.514-1.45L2.924 6.594zm9.025-3.408-4.685 2.704 4.685 2.702 4.684-2.702-4.684-2.704zm-5.468 3.937L4.81.812 0 3.6l4.325 2.498 2.513 1.449.633.365zm10.94 0 .633-.365 2.513-1.449L19.19.812l-4.325 2.498z"/></svg>
+          </div>
+          <span>Laravel</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon" style="background:#336791">
+            <svg viewBox="0 0 24 24" fill="white"><path d="M17.128 0a10.134 10.134 0 0 0-2.755.403C13.095.72 11.965 1.623 11.965 1.623c-1.498.235-3.1.667-4.37 1.478C4.933 4.54 3.809 6.716 3.805 9.362c-.002 1.065.167 2.12.497 3.13.513 1.535 1.419 3.25 2.885 4.717.47.47.94.93 1.41 1.39.14.14.2.23.2.33 0 .14-.12.19-.19.23-1.1.48-3.38 1.91-3.38 4.14 0 2.38 2.35 3.39 3.9 3.39.86 0 1.71-.21 2.38-.71.37-.28.68-.64.9-1.06.18-.32.3-.71.3-1.11l-.03-2.94c.07.1.33.24.43.3.48.29.96.48 1.44.59.51.11.97.18 1.44.18.86 0 1.82-.18 2.55-.59.2-.11.43-.27.63-.41.08-.06.21-.13.24-.2.06-.09.04-.19.04-.28l.03-12.9c.01-1.81-.62-3.58-1.76-4.9C18.48.45 17.79.08 17.12.01h-.01zm-2.61 2.1a5.04 5.04 0 0 1 2.81.97c.74.62 1.25 1.43 1.49 2.35-.04.14-.11.28-.18.4-.71 1.27-1.82 2.36-3.14 3.08-.66.36-1.38.6-2.12.74-.75.13-1.51.13-2.26.03-.33-.04-.65-.1-.97-.19-.28-.08-.57-.18-.84-.3-.27-.12-.54-.26-.79-.42a6.35 6.35 0 0 1-.56-.41c-.26-.21-.5-.45-.72-.7-.23-.26-.43-.54-.61-.84a5.48 5.48 0 0 1-.47-1.17 5.08 5.08 0 0 1-.17-1.32c0-1.53.65-2.98 1.78-4.04a5.52 5.52 0 0 1 3.29-1.43h2.22zM5.95 14.06c-.04 0-.07.01-.1.01-.45.11-.77.36-.97.65-.27.38-.34.84-.18 1.27.26.7.99 1.12 1.74 1.12.47 0 .91-.16 1.28-.44.19-.14.35-.33.47-.54.12-.22.18-.46.18-.71 0-.42-.16-.83-.44-1.14-.27-.31-.66-.5-1.08-.5-.3 0-.61.09-.9.28zm12.05.14a1.89 1.89 0 0 0-1.5.79c-.29.39-.45.87-.46 1.37-.01.51.13 1.01.42 1.42.29.41.71.71 1.19.84.22.06.45.09.69.09.35 0 .71-.08 1.03-.24.32-.16.6-.39.81-.68.22-.28.36-.61.42-.96.05-.35.02-.7-.09-1.04-.11-.33-.29-.63-.54-.87-.24-.24-.54-.41-.87-.49a1.96 1.96 0 0 0-.1-.23z"/></svg>
+          </div>
+          <span>MySQL</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon" style="background:#f05032">
+            <svg viewBox="0 0 24 24" fill="white"><path d="M23.546 10.93L13.067.452c-.604-.603-1.582-.603-2.188 0L8.708 2.627l2.76 2.76c.645-.215 1.379-.07 1.889.441.516.515.658 1.258.438 1.9l2.658 2.66c.645-.223 1.387-.078 1.9.435.721.72.721 1.884 0 2.604-.719.719-1.881.719-2.6 0-.539-.541-.674-1.337-.404-1.996L12.86 8.955v6.525c.176.086.342.203.488.348.713.721.713 1.883 0 2.6-.719.721-1.889.721-2.609 0-.719-.719-.719-1.879 0-2.598.182-.18.387-.316.605-.406V8.835c-.217-.091-.424-.222-.608-.406-.545-.545-.676-1.342-.396-2.009L7.636 3.7.45 10.881c-.6.605-.6 1.584 0 2.189l10.48 10.477c.604.604 1.582.604 2.186 0l10.43-10.43c.605-.603.605-1.582 0-2.187"/></svg>
+          </div>
+          <span>Git</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon" style="background:#007acc">
+            <svg viewBox="0 0 24 24" fill="white"><path d="M0 16.612V7.39L9.256.15l6.897 6.918L4.705 18.568 0 16.612zm24 0l-9.256 7.24-6.897-6.918L19.295 5.43 24 7.388v9.224zM11.35 12L4.44 5.09 11.35 0v12zm1.3 0V0l6.91 5.09L12.65 12z"/></svg>
+          </div>
+          <span>VS Code</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// projetos</span>
+        <h2>Meus Projetos no GitHub</h2>
+        <p class="section-sub">Busca em tempo real via GitHub API — sempre atualizado.</p>
+      </div>
+
+      <!-- Filter -->
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="JavaScript">JavaScript</button>
+        <button class="filter-btn" data-filter="PHP">PHP</button>
+        <button class="filter-btn" data-filter="HTML">HTML</button>
+        <button class="filter-btn" data-filter="Java">Java</button>
+        <button class="filter-btn" data-filter="other">Outros</button>
+      </div>
+
+      <!-- Search -->
+      <div class="search-bar">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        <input type="text" id="searchInput" placeholder="Buscar projeto..." />
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Skeleton loaders -->
+        <div class="project-skeleton"></div>
+        <div class="project-skeleton"></div>
+        <div class="project-skeleton"></div>
+        <div class="project-skeleton"></div>
+        <div class="project-skeleton"></div>
+        <div class="project-skeleton"></div>
+      </div>
+
+      <div class="no-results hidden" id="noResults">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        <p>Nenhum projeto encontrado.</p>
+      </div>
+
+      <div class="projects-cta">
+        <a href="https://github.com/jailimartins96?tab=repositories" target="_blank" rel="noopener" class="btn btn-outline">
+          Ver todos no GitHub
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// contato</span>
+        <h2>Vamos trabalhar juntos?</h2>
+        <p class="section-sub">Estou aberto a novas oportunidades e colaborações. Entre em contato!</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            </div>
+            <div>
+              <strong>GitHub</strong>
+              <a href="https://github.com/jailimartins96" target="_blank" rel="noopener">github.com/jailimartins96</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <strong>Email</strong>
+              <a href="mailto:jaymartins028@gmail.com">jaymartins028@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon" style="background:rgba(37,211,102,0.12);border-color:#25d366;color:#25d366">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+            </div>
+            <div>
+              <strong>WhatsApp</strong>
+              <a href="https://wa.me/55SEU_NUMERO" target="_blank" rel="noopener" id="whatsappLink">Enviar mensagem</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </div>
+            <div>
+              <strong>LinkedIn</strong>
+              <a href="https://www.linkedin.com/in/jaili-martins-b9aa5620b/" target="_blank" rel="noopener">linkedin.com/in/jaili-martins</a>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name">Nome</label>
+            <input type="text" id="name" name="name" placeholder="Seu nome" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="seu@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Mensagem</label>
+            <textarea id="message" name="message" rows="5" placeholder="Olá Jaili, gostaria de conversar sobre..." required></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary btn-full">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              Enviar por Email
+            </button>
+            <button type="button" class="btn btn-wpp btn-full" id="btnWpp">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+              Enviar pelo WhatsApp
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-logo">&lt;JM /&gt;</p>
+      <p class="footer-text">
+        Feito com <span style="color:#ef4444">&#10084;</span> por Jaili Martins &mdash;
+        <span id="footerYear"></span>
+      </p>
+      <p class="footer-sub">Todos os dados de projetos são buscados em tempo real do GitHub.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
